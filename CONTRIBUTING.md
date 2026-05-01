@@ -26,6 +26,18 @@ Resources should meet these criteria:
 6. **Maintained** — Prefer projects with recent activity (or clearly foundational projects that still matter)
 7. **Why now** — Include one sentence on why this resource matters for current Hermes users, not just in general
 
+## Security Review Expectations
+
+When recommending a resource that extends Hermes with tools, plugins, MCP servers, browser/device control, memory, payments, shell execution, or autonomous actions, include:
+
+- The permissions it needs and why those permissions are necessary
+- Whether it runs local code, opens network listeners, or sends data to third-party services
+- How secrets are configured, and confirmation that no example credentials are committed
+- Any required install command, with pinned versions or reviewed release tags where possible
+- Suggested sandboxing for first use when the resource touches credentials, wallets, production systems, browser profiles, or persistent memory
+
+Do not submit resources that require pasting private tokens, wallet keys, passwords, or OAuth secrets into public issues, README examples, prompts, or skill files.
+
 ## Maturity Labels
 
 Every resource in the list is tagged with a maturity level: **production**, **beta**, or **experimental**. These are assigned by maintainers based on documentation quality, maintenance activity, and community adoption.

@@ -56,6 +56,7 @@ Once you're comfortable, explore the full list below. Every resource is tagged w
 - [Domain Applications](#domain-applications)
 - [Forks & Derivatives](#forks--derivatives)
 - [Guides & Documentation](#guides--documentation)
+- [Security & Trust](#security--trust)
 - [Operational Playbooks](#operational-playbooks)
 - [Level-Up Blueprints](#level-up-blueprints)
 - [Contributing](#contributing)
@@ -246,6 +247,18 @@ Once you're comfortable, explore the full list below. Every resource is tagged w
 - **[beta]** [hermes-agent-docs](https://github.com/mudrii/hermes-agent-docs) by [mudrii](https://github.com/mudrii) - Comprehensive community documentation for Hermes Agent. Covers v0.2.0 in detail, useful supplement to the official docs for deployment patterns.
 - **[production]** [hermes-wsl-ubuntu](https://github.com/metantonio/hermes-wsl-ubuntu) by [metantonio](https://github.com/metantonio) - Step-by-step WSL2 Ubuntu setup instructions for running Hermes on Windows.
 - **[beta]** [HermesWiki](https://github.com/martymcenroe/HermesWiki) by [martymcenroe](https://github.com/martymcenroe) - Community-maintained wiki with practical patterns and deployment advice for building autonomous agents with Hermes.
+
+---
+
+## Security & Trust
+
+> This list links to third-party projects. Inclusion is not a security endorsement. Review code, permissions, install scripts, and network access before giving any tool access to your Hermes home, credentials, browser profile, wallet, or production systems.
+
+- Prefer pinned releases or reviewed commits over piping remote install scripts directly into a shell.
+- Run new tools in a sandboxed profile, container, VM, or non-production Hermes instance first.
+- Treat plugins, MCP servers, browser-control tools, memory backends, payment tools, and self-evolution systems as high-trust components; they can influence what the agent sees, remembers, runs, or spends.
+- Keep secrets in environment variables or your Hermes `.env`; never paste API keys, OAuth tokens, wallet keys, or private credentials into issues, prompts, README examples, or skill files.
+- For autonomous workflows, add approval gates for irreversible actions: sending external messages, making payments, deleting data, publishing content, changing infrastructure, or modifying production credentials.
 
 ---
 
